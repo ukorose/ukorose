@@ -11,7 +11,6 @@ My research focuses on how mesenchymal stromal cells and hematopoietic cell-deri
 - Mesenchymal stromal cell metabolism
 - Fibrocytes and hematopoietic-stromal interactions
 - Single-cell and bulk transcriptomics
-- Reproducible analysis workflows in R
 
 ## Computational skills
 
